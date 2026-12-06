@@ -22,9 +22,9 @@ components:
     images:
       - name: docker.io/library/busybox:1.38.0
         id: busybox
-      - name: docker.io/rancher/local-path-provisioner:v0.0.37
+      - name: docker.io/rancher/local-path-provisioner:v0.0.38
         id: provisioner
-      - name: ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner:0.0.37
+      - name: ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner:0.0.38
         id: charts
   - name: local-path-chart
     optional: true
