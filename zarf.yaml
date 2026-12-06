@@ -5,7 +5,7 @@ kind: ZarfPackageConfig
 metadata:
   name: csi-local-path-provider
   # renovate: datasource=docker depName=ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner
-  version: 0.0.37
+  version: 0.0.38
   annotations:
     org.opencontainers.image.source: https://github.com/colonel-byte/zarf-pkg-local-path-provider
     org.opencontainers.image.description: Zarf package for deploying local-path-provider
@@ -13,7 +13,7 @@ metadata:
 x-artifacts:
   chart:
     # renovate: datasource=docker depName=ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner
-    - ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner:0.0.37
+    - ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner:0.0.38
 components:
   - name: local-path-images
     optional: true

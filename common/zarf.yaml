@@ -13,6 +13,6 @@ component:
         url: oci://ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner
         ref:
           # renovate: datasource=docker depName=ghcr.io/rancher/local-path-provisioner/charts/local-path-provisioner
-          tag: 0.0.37
+          tag: 0.0.38
       valuesFiles:
         - path: ../values/base.yml
