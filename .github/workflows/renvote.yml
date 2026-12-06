@@ -13,6 +13,13 @@ jobs:
     runs-on: ubuntu-latest
     if: ${{ github.actor == 'colonel-byte-release-please[bot]' }}
     steps:
+      - name: Get app token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_PLEASE_GITHUB_APP_ID }}
+          private-key: ${{ secrets.RELEASE_PLEASE_GITHUB_APP_SECRET }}
+
       - name: Clone repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -37,6 +44,6 @@ jobs:
         with:
           branch: ${{ github.head_ref }}
           message: "chore(resources): updated resources files"
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          github_token: ${{ steps.app-token.outputs.token }}
           author_name: colonel-byte-release-please[bot]
           author_email: 269297074+colonel-byte-release-please[bot]@users.noreply.github.com
