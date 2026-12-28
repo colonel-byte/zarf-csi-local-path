@@ -27,7 +27,7 @@ jobs:
           fetch-depth: 0
 
       - name: Configure gitsign
-        uses: chainguard-dev/actions/setup-gitsign@eb10cf748eddaeeef43f501a721d60a34ab90e1a # v1.8.7
+        uses: chainguard-dev/actions/setup-gitsign@0863f45219c1d06a5b4e5673ac9c479e0c584fa3 # v1.8.8
 
       - name: Install The Latest Release Version of Zarf
         uses: zarf-dev/setup-zarf@10e539efed02f75ec39eb8823e22a5c795f492ae # v1.0.1
